@@ -10,9 +10,9 @@ import time
 from multiprocessing import Pool
 from pathlib import Path
 
-from cloudops.detectors import SeasonalCUSUM
-from cloudops.evaluate import accumulate, run_detector, summarize
-from cloudops.simulator import METRICS, POINTS_PER_DAY, STEP_S, generate
+from tripwire.detectors import SeasonalCUSUM
+from tripwire.evaluate import accumulate, run_detector, summarize
+from tripwire.simulator import METRICS, POINTS_PER_DAY, STEP_S, generate
 
 ROOT = Path(__file__).resolve().parent.parent
 DETECTORS = ["StaticThreshold", "EWMAZScore", "SeasonalCUSUM"]

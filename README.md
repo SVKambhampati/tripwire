@@ -75,14 +75,14 @@ Full output: [`results/ingest.json`](results/ingest.json).
 
 ## How it works
 
-**Telemetry and ground truth** (`functions/cloudops/simulator.py`). Four services
+**Telemetry and ground truth** (`functions/tripwire/simulator.py`). Four services
 emit CPU, memory, p95 latency, error rate and request rate every 30s. Load
 follows a daily cycle, memory has a GC sawtooth and a daily deploy reset, and
 latency and errors have benign one-sample blips. Five fault types are injected
 with labels: CPU spike, memory leak, latency degradation, error burst and
 traffic drop. Day 1 contains no faults, so baselines can warm up.
 
-**Detectors** (`functions/cloudops/detectors.py`). All three are streaming
+**Detectors** (`functions/tripwire/detectors.py`). All three are streaming
 (`update(ts, value) -> bool`) and serialize their state as JSON:
 
 - *Static thresholds*: the original rules (CPU > 85, memory > 85, error rate > 0.10).
@@ -95,7 +95,7 @@ traffic drop. Day 1 contains no faults, so baselines can warm up.
   profile only learns from normal-looking points, so a fault never gets absorbed
   into the baseline.
 
-**Consumer** (`functions/cloudops/pipeline.py`). Ingest sets the Event Hub
+**Consumer** (`functions/tripwire/pipeline.py`). Ingest sets the Event Hub
 partition key to the service name. One consumer therefore owns each service's
 detector state, so no locking is needed. State is loaded and saved once per
 batch. Event Hubs delivers at least once, so samples at or before the last
@@ -146,7 +146,7 @@ cd functions && func azure functionapp publish <functionAppName output>
 ```
 functions/            Azure Functions app (deployable unit)
   function_app.py     HTTP ingest/read endpoints + batched Event Hub consumer
-  cloudops/           simulator, detectors, alerting, pipeline, store, evaluate
+  tripwire/           simulator, detectors, alerting, pipeline, store, evaluate
 benchmarks/           detection_eval, tune_detector, query_bench, ingest_bench
 results/              committed benchmark output (the dashboard reads these)
 infra/                Bicep template + Event Hubs emulator config

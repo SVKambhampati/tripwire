@@ -18,7 +18,7 @@ from pathlib import Path
 from azure.eventhub import EventData, EventHubProducerClient
 from azure.eventhub.exceptions import EventDataSendError
 
-from cloudops.simulator import METRICS, STEP_S, generate
+from tripwire.simulator import METRICS, STEP_S, generate
 
 ROOT = Path(__file__).resolve().parent.parent
 

@@ -18,7 +18,7 @@ from pathlib import Path
 
 from azure.storage.blob import BlobServiceClient
 
-from cloudops.store import TableStore
+from tripwire.store import TableStore
 
 AZURITE = ("DefaultEndpointsProtocol=http;AccountName=devstoreaccount1;"
            "AccountKey=Eby8vdM02xNOcqFlqUwJPLlmEtlCDXJ1OUzFT50uSRZ6IFsuFq2UVErCz4I6tq/K1SZFPTOtr/KBHBeksoGMGw==;"

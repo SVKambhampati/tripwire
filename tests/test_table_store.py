@@ -6,8 +6,8 @@ import uuid
 import pytest
 
 from benchmarks.query_bench import AZURITE
-from cloudops.pipeline import process
-from cloudops.store import MemoryStore, TableStore
+from tripwire.pipeline import process
+from tripwire.store import MemoryStore, TableStore
 from tests.test_pipeline import _events
 
 

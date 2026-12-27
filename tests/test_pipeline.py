@@ -1,8 +1,8 @@
 import pytest
 
-from cloudops.pipeline import InvalidEvent, process, validate
-from cloudops.simulator import METRICS, STEP_S, generate
-from cloudops.store import MemoryStore
+from tripwire.pipeline import InvalidEvent, process, validate
+from tripwire.simulator import METRICS, STEP_S, generate
+from tripwire.store import MemoryStore
 
 
 def _events(seed=11, service="checkout-api"):

@@ -1,7 +1,7 @@
 import json
 
-from cloudops.detectors import DETECTORS, SeasonalCUSUM, StaticThreshold, _Base
-from cloudops.simulator import METRICS, STEP_S, generate
+from tripwire.detectors import DETECTORS, SeasonalCUSUM, StaticThreshold, _Base
+from tripwire.simulator import METRICS, STEP_S, generate
 
 
 def test_static_threshold_matches_original_rules():

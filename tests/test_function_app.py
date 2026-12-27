@@ -4,7 +4,7 @@ import azure.functions as func
 import pytest
 
 import function_app as fa
-from cloudops.store import MemoryStore
+from tripwire.store import MemoryStore
 
 
 def _call(fn, req):

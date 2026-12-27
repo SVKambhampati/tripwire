@@ -1,5 +1,5 @@
-from cloudops.evaluate import evaluate, score
-from cloudops.simulator import Fault, STEP_S, generate
+from tripwire.evaluate import evaluate, score
+from tripwire.simulator import Fault, STEP_S, generate
 
 
 def test_generate_is_deterministic_and_faults_after_warmup():

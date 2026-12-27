@@ -12,8 +12,8 @@ import os
 
 import azure.functions as func
 
-from cloudops.pipeline import MAX_BATCH, InvalidEvent, process, validate
-from cloudops.store import TableStore
+from tripwire.pipeline import MAX_BATCH, InvalidEvent, process, validate
+from tripwire.store import TableStore
 
 app = func.FunctionApp()
 EVENT_HUB_NAME = os.getenv("EVENT_HUB_NAME", "cloud-ops-events")

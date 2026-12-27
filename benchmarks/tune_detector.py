@@ -8,8 +8,8 @@ import itertools
 import json
 from multiprocessing import Pool
 
-from cloudops.evaluate import evaluate
-from cloudops.simulator import METRICS
+from tripwire.evaluate import evaluate
+from tripwire.simulator import METRICS
 
 TUNE_SEEDS = range(20)
 GRIDS = {
