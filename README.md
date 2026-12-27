@@ -1,4 +1,6 @@
-# CloudOps Monitor: streaming anomaly detection on Azure
+# Tripwire
+
+Streaming anomaly detection and alerting on Azure Event Hubs and Functions.
 
 An event-driven observability pipeline on Azure Event Hubs, Functions and Table
 Storage. It learns each service's daily baseline and flags anomalies as data

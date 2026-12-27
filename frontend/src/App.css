@@ -1,5 +1,5 @@
 /* ============================================================
-   CloudOps Monitor — Apple-inspired design system
+   Tripwire — Apple-inspired design system
    ============================================================ */
 
 :root {
@@ -103,7 +103,6 @@ body {
   border-bottom: 1px solid var(--border); position: sticky; top: 0; z-index: 100;
 }
 .logo { font-size: 14px; font-weight: 600; letter-spacing: -0.01em; }
-.logo-slash { color: var(--text-3); margin: 0 2px; }
 .mode { display: inline-flex; align-items: center; gap: 8px; font-size: 12px; color: var(--text-2); margin-right: auto; }
 .mode-dot { width: 7px; height: 7px; border-radius: 50%; background: var(--blue); }
 .mode--live .mode-dot { background: var(--green); box-shadow: 0 0 8px var(--green); }

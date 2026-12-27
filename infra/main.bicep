@@ -1,4 +1,4 @@
-// CloudOps platform: Event Hubs + Table storage + Flex Consumption Function App + App Insights.
+// Tripwire: Event Hubs + Table storage + Flex Consumption Function App + App Insights.
 // Deploy: az deployment group create -g <rg> -f infra/main.bicep -p dashboardOrigin=https://<your-site>
 param location string = resourceGroup().location
 param prefix string = 'cloudops'
